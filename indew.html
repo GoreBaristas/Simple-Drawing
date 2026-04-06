@@ -1,0 +1,161 @@
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Drawing</title>
+    <style>
+        @font-face {
+            font-family: myFont;
+            src: url(Pencil.otf);
+        }
+
+        * {
+            font-family: myFont;
+        }
+
+        * {
+            cursor: url('https://cdn.cursors-4u.net/previews/chrome-handwriting-54cdd65f-32.webp') 34 61, auto !important;
+        }
+
+        body {
+            height: 100%;
+            margin: 0;
+            background-color: #ffffff;
+            background-image: url('angelicpretty83.gif');
+            background-size: auto;
+            background-repeat: repeat;
+            min-height: 100vh;
+        }
+
+        button {
+            background-color: rgb(255, 255, 255);
+            border: 2px solid black;
+            border-style: dotted dashed solid double;
+            font-size: 12px;
+            cursor: pointer;
+        }
+
+        input[type="color" i] {
+            border-radius: 25%;
+            inline-size: 50px;
+            block-size: 30px;
+            border-width: 1px;
+            border-style: solid;
+            border-color: rgb(0, 0, 0);
+            cursor: pointer;
+        }
+
+        input[type="range" i] {
+            accent-color: #000000;
+            background: transparent;
+            cursor: pointer;
+        }
+
+        h1 {
+            font-size: 14px;
+            max-width: 800px;
+            background-color: rgb(255, 255, 255);
+            border: 1px solid black;
+            border-style: dotted dashed solid double;
+        }
+
+
+        h5 {
+            font-size: 10px;
+            padding: 5px;
+            max-width: 800px;
+            border: #ffffff;
+            background-color: rgb(255, 255, 255);
+        }
+
+        p {
+            font-size: 14px;
+            max-width: 800px;
+            background-color: rgb(255, 255, 255);
+            border: 1px solid black;
+            border-style: dotted dashed solid double;
+        }
+
+        .container {
+            background-color: whitesmoke;
+            position: relative;
+            width: 800px;
+        }
+
+        .gif {
+            margin-bottom: 10px;
+            position: relative;
+            max-width: 10vw;
+            width: 8vw;
+            height: auto;
+        }
+
+        .gif_ {
+            position: relative;
+            max-width: 2vw;
+            width: 1vw;
+            height: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+        <center>
+            <h1>
+                <img src="painting.gif" style="width: 80px; height: auto;">
+                <img src="welcome 16.gif" style="width: 500px; height: auto;">
+                <img src="nnr214.gif" style="width: 80px; height: auto;">
+            </h1>
+        </center>
+        <p>This is A SIMPLE DRAWING WEB <3 <img src="hs66.gif" width="30" height="auto">
+        </p>
+        <button id="eraser">Switch to Eraser</button>
+        <button id="clear">Clear Canvas</button>
+    </center>
+    <div class="color-field">
+        <center>
+            <label for="color-picker">Choose a color:</label>
+            <input type="color" id="color-picker" name="color-picker" value="#000000">
+            <input type="range" id="brush-size" name="brush-size" min="1" max="50" value="5">
+        </center>
+
+        <center>
+            <img src="gif22.gif" class="gif">
+            <canvas id="canvas" width="800" height="600"
+                style="border: 5px solid black; border-style: dotted dashed solid double; background-color: #ffffff;"></canvas>
+            <img src="image012.gif" class="gif">
+        </center>
+
+        <center>
+            <p>
+                <img src="heartbounce.gif" class="gif_">
+                Ctrl + Z to undo, Ctrl + Shift + Z to redo
+                <img src="Dog1.gif" class="gif_">
+            </p>
+            <h5>
+                This is a simple drawing web created by me, using HTML5 canvas and JavaScript.
+                You can draw with different colors and brush sizes, and also switch to an eraser to correct your
+                mistakes.
+                <br>I hope you enjoy using it !
+            </h5>
+            <img src="kao039.gif">
+        </center>
+
+        <center>
+            <p>
+                <img src="notperfect.gif">
+                <img src="neocities-yellow.gif">
+                <img src="nec.gif" class="gif2">
+                <img src="neonlove_lani.gif">
+                <img src="mlespaint.gif">
+                <img src="weblogo2.gif">
+                <img src="wing1.gif">
+            </p>
+        </center>
+
+        <script src="indew.js"></script>
+</body>
+
+</html>
